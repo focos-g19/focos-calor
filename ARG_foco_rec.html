@@ -25,7 +25,7 @@
             <meta name="viewport" content="width=device-width,
                 initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
             <style>
-                #map_7bce6d642720045bba28ed0232c60a79 {
+                #map_4f4817488e009e4f145ed24b6b62f7c7 {
                     position: relative;
                     width: 100.0%;
                     height: 100.0%;
@@ -64,7 +64,7 @@
                                 font-family:'Arial', monospace;"><b>CONAE - Focos de Calor Diarios Acumulados - Satélite GOES 19</b></h3>
            
     
-	           <h3 align="center" style="font-size:20px;;color: #FFFFFF"><b>Fecha 2026-12-26 Hora:10:40</b></h3>
+	           <h3 align="center" style="font-size:20px;;color: #FFFFFF"><b>Fecha 2026-12-26 Hora:10:50</b></h3>
 	           
     
 	           <h3 align="center" style="font-size:20px"><b> </b></h3>
@@ -104,16 +104,16 @@
     </script>
     
     
-            <div class="folium-map" id="map_7bce6d642720045bba28ed0232c60a79" ></div>
+            <div class="folium-map" id="map_4f4817488e009e4f145ed24b6b62f7c7" ></div>
         
 </body>
 <script>
     
     
-            var map_7bce6d642720045bba28ed0232c60a79 = L.map(
-                "map_7bce6d642720045bba28ed0232c60a79",
+            var map_4f4817488e009e4f145ed24b6b62f7c7 = L.map(
+                "map_4f4817488e009e4f145ed24b6b62f7c7",
                 {
-                    center: [-44.614386, -68.57576999999999],
+                    center: [-38.076476, -65.541275],
                     crs: L.CRS.EPSG3857,
                     zoom: 5,
                     zoomControl: true,
@@ -125,190 +125,295 @@
 
         
     
-            var tile_layer_8fd8e61547593aae23204b2c2622c5bd = L.tileLayer(
+            var tile_layer_1305c402924bab8b6da323c125abcda4 = L.tileLayer(
                 "https://wms.ign.gob.ar/geoserver/gwc/service/tms/1.0.0/mapabase_gris@EPSG:3857@png/{z}/{x}/{-y}.png",
                 {"attribution": " ", "detectRetina": false, "maxZoom": 18, "minZoom": 0, "noWrap": false, "opacity": 1, "subdomains": "abc", "tms": false}
             );
         
     
-            tile_layer_8fd8e61547593aae23204b2c2622c5bd.addTo(map_7bce6d642720045bba28ed0232c60a79);
+            tile_layer_1305c402924bab8b6da323c125abcda4.addTo(map_4f4817488e009e4f145ed24b6b62f7c7);
         
     
-            var marker_cluster_6a246ee554a44ffa30ca82ea99cb8682 = L.markerClusterGroup(
+            var marker_cluster_84ace0ee383364e7bfaf97c3c6baff4e = L.markerClusterGroup(
                 {}
             );
         
     
-            marker_cluster_6a246ee554a44ffa30ca82ea99cb8682.addTo(map_7bce6d642720045bba28ed0232c60a79);
+            marker_cluster_84ace0ee383364e7bfaf97c3c6baff4e.addTo(map_4f4817488e009e4f145ed24b6b62f7c7);
         
     
-            var marker_cluster_f76d6ab4aa882a5b363bcabfc4b37ba4 = L.markerClusterGroup(
+            var marker_cluster_efcf3298759944cc49f7ee8c689473c7 = L.markerClusterGroup(
                 {}
             );
         
     
-            var circle_marker_837b9c4b8174935ca0d65cac27cdc745 = L.circleMarker(
+            var circle_marker_a7971b2d05b1c113da403fed0cb280c6 = L.circleMarker(
+                [-24.88028, -60.05619],
+                {"bubblingMouseEvents": true, "color": "#1f2937", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#a52d9fff", "fillOpacity": 0.9, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1, "radius": 5, "stroke": true, "weight": 1}
+            ).addTo(marker_cluster_efcf3298759944cc49f7ee8c689473c7);
+        
+    
+        var popup_64377827739e9188e0f68f16a654e41a = L.popup({"maxWidth": 350});
+
+        
+            
+                var html_322c49d426a683482bd1b7c53578b873 = $(`<div id="html_322c49d426a683482bd1b7c53578b873" style="width: 100.0%; height: 100.0%;">     <div style="font-family:Arial; font-size:12px;">       <b>Foco GOES-19</b>       <table style="border-collapse:collapse;margin-top:6px;">         <tr><th style='text-align:left;padding-right:8px'>lat</th><td>-24.88028</td></tr><tr><th style='text-align:left;padding-right:8px'>lon</th><td>-60.05619</td></tr><tr><th style='text-align:left;padding-right:8px'>Power</th><td>34.0984</td></tr><tr><th style='text-align:left;padding-right:8px'>fecha</th><td>2026-12-26</td></tr><tr><th style='text-align:left;padding-right:8px'>hora</th><td>10</td></tr><tr><th style='text-align:left;padding-right:8px'>minutos</th><td>50</td></tr>       </table>     </div>     </div>`)[0];
+                popup_64377827739e9188e0f68f16a654e41a.setContent(html_322c49d426a683482bd1b7c53578b873);
+            
+        
+
+        circle_marker_a7971b2d05b1c113da403fed0cb280c6.bindPopup(popup_64377827739e9188e0f68f16a654e41a)
+        ;
+
+        
+    
+    
+            var circle_marker_0d4a8407065ed003e1976b955ef8896f = L.circleMarker(
+                [-24.89825, -60.05619],
+                {"bubblingMouseEvents": true, "color": "#1f2937", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#a52d9fff", "fillOpacity": 0.9, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1, "radius": 5, "stroke": true, "weight": 1}
+            ).addTo(marker_cluster_efcf3298759944cc49f7ee8c689473c7);
+        
+    
+        var popup_c2f08a81a8230e5a6caadd61cdbcdf34 = L.popup({"maxWidth": 350});
+
+        
+            
+                var html_72e2ba050cfac090783a32f0904733ab = $(`<div id="html_72e2ba050cfac090783a32f0904733ab" style="width: 100.0%; height: 100.0%;">     <div style="font-family:Arial; font-size:12px;">       <b>Foco GOES-19</b>       <table style="border-collapse:collapse;margin-top:6px;">         <tr><th style='text-align:left;padding-right:8px'>lat</th><td>-24.89825</td></tr><tr><th style='text-align:left;padding-right:8px'>lon</th><td>-60.05619</td></tr><tr><th style='text-align:left;padding-right:8px'>Power</th><td>34.0984</td></tr><tr><th style='text-align:left;padding-right:8px'>fecha</th><td>2026-12-26</td></tr><tr><th style='text-align:left;padding-right:8px'>hora</th><td>10</td></tr><tr><th style='text-align:left;padding-right:8px'>minutos</th><td>50</td></tr>       </table>     </div>     </div>`)[0];
+                popup_c2f08a81a8230e5a6caadd61cdbcdf34.setContent(html_72e2ba050cfac090783a32f0904733ab);
+            
+        
+
+        circle_marker_0d4a8407065ed003e1976b955ef8896f.bindPopup(popup_c2f08a81a8230e5a6caadd61cdbcdf34)
+        ;
+
+        
+    
+    
+            var circle_marker_4f35d0e5a3438edcdedd857dd7567eae = L.circleMarker(
                 [-33.89933, -60.57721],
-                {"bubblingMouseEvents": true, "color": "#1f2937", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#8624c4ff", "fillOpacity": 0.9, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1, "radius": 5, "stroke": true, "weight": 1}
-            ).addTo(marker_cluster_f76d6ab4aa882a5b363bcabfc4b37ba4);
+                {"bubblingMouseEvents": true, "color": "#1f2937", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ca3971ff", "fillOpacity": 0.9, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1, "radius": 5, "stroke": true, "weight": 1}
+            ).addTo(marker_cluster_efcf3298759944cc49f7ee8c689473c7);
         
     
-        var popup_6987a1227e7614bd81dd4137a0847f62 = L.popup({"maxWidth": 350});
+        var popup_a2df5d42131b037b041b85d8beb5b5e7 = L.popup({"maxWidth": 350});
 
         
             
-                var html_5b24b1e74634a2309928aaa1044c05ba = $(`<div id="html_5b24b1e74634a2309928aaa1044c05ba" style="width: 100.0%; height: 100.0%;">     <div style="font-family:Arial; font-size:12px;">       <b>Foco GOES-19</b>       <table style="border-collapse:collapse;margin-top:6px;">         <tr><th style='text-align:left;padding-right:8px'>lat</th><td>-33.89933</td></tr><tr><th style='text-align:left;padding-right:8px'>lon</th><td>-60.57721</td></tr><tr><th style='text-align:left;padding-right:8px'>Power</th><td>29.59723</td></tr><tr><th style='text-align:left;padding-right:8px'>fecha</th><td>2026-12-26</td></tr><tr><th style='text-align:left;padding-right:8px'>hora</th><td>10</td></tr><tr><th style='text-align:left;padding-right:8px'>minutos</th><td>40</td></tr>       </table>     </div>     </div>`)[0];
-                popup_6987a1227e7614bd81dd4137a0847f62.setContent(html_5b24b1e74634a2309928aaa1044c05ba);
+                var html_4dabfef32b944f2a9f7b59939b43e6b7 = $(`<div id="html_4dabfef32b944f2a9f7b59939b43e6b7" style="width: 100.0%; height: 100.0%;">     <div style="font-family:Arial; font-size:12px;">       <b>Foco GOES-19</b>       <table style="border-collapse:collapse;margin-top:6px;">         <tr><th style='text-align:left;padding-right:8px'>lat</th><td>-33.89933</td></tr><tr><th style='text-align:left;padding-right:8px'>lon</th><td>-60.57721</td></tr><tr><th style='text-align:left;padding-right:8px'>Power</th><td>31.29894</td></tr><tr><th style='text-align:left;padding-right:8px'>fecha</th><td>2026-12-26</td></tr><tr><th style='text-align:left;padding-right:8px'>hora</th><td>10</td></tr><tr><th style='text-align:left;padding-right:8px'>minutos</th><td>50</td></tr>       </table>     </div>     </div>`)[0];
+                popup_a2df5d42131b037b041b85d8beb5b5e7.setContent(html_4dabfef32b944f2a9f7b59939b43e6b7);
             
         
 
-        circle_marker_837b9c4b8174935ca0d65cac27cdc745.bindPopup(popup_6987a1227e7614bd81dd4137a0847f62)
+        circle_marker_4f35d0e5a3438edcdedd857dd7567eae.bindPopup(popup_a2df5d42131b037b041b85d8beb5b5e7)
         ;
 
         
     
     
-            var circle_marker_41316dcd73c4e9e9228d9c0d71e81859 = L.circleMarker(
-                [-47.28417, -70.58439],
+            var circle_marker_a8dc468fe38fae3007aed41c91bec90c = L.circleMarker(
+                [-38.51665, -61.15213],
+                {"bubblingMouseEvents": true, "color": "#1f2937", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#8724c3ff", "fillOpacity": 0.9, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1, "radius": 5, "stroke": true, "weight": 1}
+            ).addTo(marker_cluster_efcf3298759944cc49f7ee8c689473c7);
+        
+    
+        var popup_32ba506688e06fee5973a77242ea48cb = L.popup({"maxWidth": 350});
+
+        
+            
+                var html_bcc7a4418c57e317b07fe820d65b99f8 = $(`<div id="html_bcc7a4418c57e317b07fe820d65b99f8" style="width: 100.0%; height: 100.0%;">     <div style="font-family:Arial; font-size:12px;">       <b>Foco GOES-19</b>       <table style="border-collapse:collapse;margin-top:6px;">         <tr><th style='text-align:left;padding-right:8px'>lat</th><td>-38.51665</td></tr><tr><th style='text-align:left;padding-right:8px'>lon</th><td>-61.15213</td></tr><tr><th style='text-align:left;padding-right:8px'>Power</th><td>36.29792</td></tr><tr><th style='text-align:left;padding-right:8px'>fecha</th><td>2026-12-26</td></tr><tr><th style='text-align:left;padding-right:8px'>hora</th><td>10</td></tr><tr><th style='text-align:left;padding-right:8px'>minutos</th><td>50</td></tr>       </table>     </div>     </div>`)[0];
+                popup_32ba506688e06fee5973a77242ea48cb.setContent(html_bcc7a4418c57e317b07fe820d65b99f8);
+            
+        
+
+        circle_marker_a8dc468fe38fae3007aed41c91bec90c.bindPopup(popup_32ba506688e06fee5973a77242ea48cb)
+        ;
+
+        
+    
+    
+            var circle_marker_4250fd93cba4c49fc366fcbdc0a8d4be = L.circleMarker(
+                [-38.51665, -61.13416],
+                {"bubblingMouseEvents": true, "color": "#1f2937", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#8724c3ff", "fillOpacity": 0.9, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1, "radius": 5, "stroke": true, "weight": 1}
+            ).addTo(marker_cluster_efcf3298759944cc49f7ee8c689473c7);
+        
+    
+        var popup_71b68fe83337f035d52238f60aa83d5a = L.popup({"maxWidth": 350});
+
+        
+            
+                var html_1c5afa7e889687a646579788a20bc722 = $(`<div id="html_1c5afa7e889687a646579788a20bc722" style="width: 100.0%; height: 100.0%;">     <div style="font-family:Arial; font-size:12px;">       <b>Foco GOES-19</b>       <table style="border-collapse:collapse;margin-top:6px;">         <tr><th style='text-align:left;padding-right:8px'>lat</th><td>-38.51665</td></tr><tr><th style='text-align:left;padding-right:8px'>lon</th><td>-61.13416</td></tr><tr><th style='text-align:left;padding-right:8px'>Power</th><td>36.29792</td></tr><tr><th style='text-align:left;padding-right:8px'>fecha</th><td>2026-12-26</td></tr><tr><th style='text-align:left;padding-right:8px'>hora</th><td>10</td></tr><tr><th style='text-align:left;padding-right:8px'>minutos</th><td>50</td></tr>       </table>     </div>     </div>`)[0];
+                popup_71b68fe83337f035d52238f60aa83d5a.setContent(html_1c5afa7e889687a646579788a20bc722);
+            
+        
+
+        circle_marker_4250fd93cba4c49fc366fcbdc0a8d4be.bindPopup(popup_71b68fe83337f035d52238f60aa83d5a)
+        ;
+
+        
+    
+    
+            var circle_marker_950c4f345de69d23f412b44538c56320 = L.circleMarker(
+                [-40.63666, -70.83592],
                 {"bubblingMouseEvents": true, "color": "#1f2937", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#34c456ff", "fillOpacity": 0.9, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1, "radius": 5, "stroke": true, "weight": 1}
-            ).addTo(marker_cluster_f76d6ab4aa882a5b363bcabfc4b37ba4);
+            ).addTo(marker_cluster_efcf3298759944cc49f7ee8c689473c7);
         
     
-        var popup_dd291839f729446909d357a90c1c5973 = L.popup({"maxWidth": 350});
+        var popup_ccee226ee76b1a0cb4a51b21acad4624 = L.popup({"maxWidth": 350});
 
         
             
-                var html_7128d5c8106babc0e74d5de5952f8912 = $(`<div id="html_7128d5c8106babc0e74d5de5952f8912" style="width: 100.0%; height: 100.0%;">     <div style="font-family:Arial; font-size:12px;">       <b>Foco GOES-19</b>       <table style="border-collapse:collapse;margin-top:6px;">         <tr><th style='text-align:left;padding-right:8px'>lat</th><td>-47.28417</td></tr><tr><th style='text-align:left;padding-right:8px'>lon</th><td>-70.58439</td></tr><tr><th style='text-align:left;padding-right:8px'>Power</th><td>8.50037</td></tr><tr><th style='text-align:left;padding-right:8px'>fecha</th><td>2026-12-26</td></tr><tr><th style='text-align:left;padding-right:8px'>hora</th><td>10</td></tr><tr><th style='text-align:left;padding-right:8px'>minutos</th><td>40</td></tr>       </table>     </div>     </div>`)[0];
-                popup_dd291839f729446909d357a90c1c5973.setContent(html_7128d5c8106babc0e74d5de5952f8912);
+                var html_535282de56959982722d70401612daca = $(`<div id="html_535282de56959982722d70401612daca" style="width: 100.0%; height: 100.0%;">     <div style="font-family:Arial; font-size:12px;">       <b>Foco GOES-19</b>       <table style="border-collapse:collapse;margin-top:6px;">         <tr><th style='text-align:left;padding-right:8px'>lat</th><td>-40.63666</td></tr><tr><th style='text-align:left;padding-right:8px'>lon</th><td>-70.83592</td></tr><tr><th style='text-align:left;padding-right:8px'>Power</th><td>3.77179</td></tr><tr><th style='text-align:left;padding-right:8px'>fecha</th><td>2026-12-26</td></tr><tr><th style='text-align:left;padding-right:8px'>hora</th><td>10</td></tr><tr><th style='text-align:left;padding-right:8px'>minutos</th><td>50</td></tr>       </table>     </div>     </div>`)[0];
+                popup_ccee226ee76b1a0cb4a51b21acad4624.setContent(html_535282de56959982722d70401612daca);
             
         
 
-        circle_marker_41316dcd73c4e9e9228d9c0d71e81859.bindPopup(popup_dd291839f729446909d357a90c1c5973)
+        circle_marker_950c4f345de69d23f412b44538c56320.bindPopup(popup_ccee226ee76b1a0cb4a51b21acad4624)
         ;
 
         
     
     
-            var circle_marker_93dcc3fd5754b52a9f08dfb00115c51e = L.circleMarker(
-                [-47.28417, -70.56643],
-                {"bubblingMouseEvents": true, "color": "#1f2937", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#34c456ff", "fillOpacity": 0.9, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1, "radius": 5, "stroke": true, "weight": 1}
-            ).addTo(marker_cluster_f76d6ab4aa882a5b363bcabfc4b37ba4);
+            var circle_marker_29ef418df42f109d6dbce0cd70d20fff = L.circleMarker(
+                [-42.70278, -70.78202],
+                {"bubblingMouseEvents": true, "color": "#1f2937", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#acb923ff", "fillOpacity": 0.9, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1, "radius": 5, "stroke": true, "weight": 1}
+            ).addTo(marker_cluster_efcf3298759944cc49f7ee8c689473c7);
         
     
-        var popup_9bfafe13589bb4cda8a7354647a3f858 = L.popup({"maxWidth": 350});
+        var popup_256f0e7bcf266dd18db9e86937d10d43 = L.popup({"maxWidth": 350});
 
         
             
-                var html_c7b1e396a41c09928bb375e7db5b0baa = $(`<div id="html_c7b1e396a41c09928bb375e7db5b0baa" style="width: 100.0%; height: 100.0%;">     <div style="font-family:Arial; font-size:12px;">       <b>Foco GOES-19</b>       <table style="border-collapse:collapse;margin-top:6px;">         <tr><th style='text-align:left;padding-right:8px'>lat</th><td>-47.28417</td></tr><tr><th style='text-align:left;padding-right:8px'>lon</th><td>-70.56643</td></tr><tr><th style='text-align:left;padding-right:8px'>Power</th><td>8.50037</td></tr><tr><th style='text-align:left;padding-right:8px'>fecha</th><td>2026-12-26</td></tr><tr><th style='text-align:left;padding-right:8px'>hora</th><td>10</td></tr><tr><th style='text-align:left;padding-right:8px'>minutos</th><td>40</td></tr>       </table>     </div>     </div>`)[0];
-                popup_9bfafe13589bb4cda8a7354647a3f858.setContent(html_c7b1e396a41c09928bb375e7db5b0baa);
+                var html_52d088da7ceac058516696986d88690b = $(`<div id="html_52d088da7ceac058516696986d88690b" style="width: 100.0%; height: 100.0%;">     <div style="font-family:Arial; font-size:12px;">       <b>Foco GOES-19</b>       <table style="border-collapse:collapse;margin-top:6px;">         <tr><th style='text-align:left;padding-right:8px'>lat</th><td>-42.70278</td></tr><tr><th style='text-align:left;padding-right:8px'>lon</th><td>-70.78202</td></tr><tr><th style='text-align:left;padding-right:8px'>Power</th><td>8.83982</td></tr><tr><th style='text-align:left;padding-right:8px'>fecha</th><td>2026-12-26</td></tr><tr><th style='text-align:left;padding-right:8px'>hora</th><td>10</td></tr><tr><th style='text-align:left;padding-right:8px'>minutos</th><td>50</td></tr>       </table>     </div>     </div>`)[0];
+                popup_256f0e7bcf266dd18db9e86937d10d43.setContent(html_52d088da7ceac058516696986d88690b);
             
         
 
-        circle_marker_93dcc3fd5754b52a9f08dfb00115c51e.bindPopup(popup_9bfafe13589bb4cda8a7354647a3f858)
+        circle_marker_29ef418df42f109d6dbce0cd70d20fff.bindPopup(popup_256f0e7bcf266dd18db9e86937d10d43)
         ;
 
         
     
     
-            var circle_marker_a1f31e4b9a7da14c35da516bd8bd3d39 = L.circleMarker(
-                [-47.30213, -70.58439],
-                {"bubblingMouseEvents": true, "color": "#1f2937", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#34c456ff", "fillOpacity": 0.9, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1, "radius": 5, "stroke": true, "weight": 1}
-            ).addTo(marker_cluster_f76d6ab4aa882a5b363bcabfc4b37ba4);
+            var circle_marker_d8ebada9d913a47a6684b6379f149d8b = L.circleMarker(
+                [-42.72074, -70.78202],
+                {"bubblingMouseEvents": true, "color": "#1f2937", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#acb923ff", "fillOpacity": 0.9, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1, "radius": 5, "stroke": true, "weight": 1}
+            ).addTo(marker_cluster_efcf3298759944cc49f7ee8c689473c7);
         
     
-        var popup_c8137a670021a2a4bd09ce857ab2597b = L.popup({"maxWidth": 350});
+        var popup_e75357d65235403a6e779c5fbbd84edd = L.popup({"maxWidth": 350});
 
         
             
-                var html_c036110f71c29fb8dfa11351c6882275 = $(`<div id="html_c036110f71c29fb8dfa11351c6882275" style="width: 100.0%; height: 100.0%;">     <div style="font-family:Arial; font-size:12px;">       <b>Foco GOES-19</b>       <table style="border-collapse:collapse;margin-top:6px;">         <tr><th style='text-align:left;padding-right:8px'>lat</th><td>-47.30213</td></tr><tr><th style='text-align:left;padding-right:8px'>lon</th><td>-70.58439</td></tr><tr><th style='text-align:left;padding-right:8px'>Power</th><td>8.50037</td></tr><tr><th style='text-align:left;padding-right:8px'>fecha</th><td>2026-12-26</td></tr><tr><th style='text-align:left;padding-right:8px'>hora</th><td>10</td></tr><tr><th style='text-align:left;padding-right:8px'>minutos</th><td>40</td></tr>       </table>     </div>     </div>`)[0];
-                popup_c8137a670021a2a4bd09ce857ab2597b.setContent(html_c036110f71c29fb8dfa11351c6882275);
+                var html_f693901a97ff44ee749eb09e6a40c201 = $(`<div id="html_f693901a97ff44ee749eb09e6a40c201" style="width: 100.0%; height: 100.0%;">     <div style="font-family:Arial; font-size:12px;">       <b>Foco GOES-19</b>       <table style="border-collapse:collapse;margin-top:6px;">         <tr><th style='text-align:left;padding-right:8px'>lat</th><td>-42.72074</td></tr><tr><th style='text-align:left;padding-right:8px'>lon</th><td>-70.78202</td></tr><tr><th style='text-align:left;padding-right:8px'>Power</th><td>8.83982</td></tr><tr><th style='text-align:left;padding-right:8px'>fecha</th><td>2026-12-26</td></tr><tr><th style='text-align:left;padding-right:8px'>hora</th><td>10</td></tr><tr><th style='text-align:left;padding-right:8px'>minutos</th><td>50</td></tr>       </table>     </div>     </div>`)[0];
+                popup_e75357d65235403a6e779c5fbbd84edd.setContent(html_f693901a97ff44ee749eb09e6a40c201);
             
         
 
-        circle_marker_a1f31e4b9a7da14c35da516bd8bd3d39.bindPopup(popup_c8137a670021a2a4bd09ce857ab2597b)
+        circle_marker_d8ebada9d913a47a6684b6379f149d8b.bindPopup(popup_e75357d65235403a6e779c5fbbd84edd)
         ;
 
         
     
     
-            var circle_marker_2d9bdd14ed360ba2d41befe12bedba19 = L.circleMarker(
-                [-47.30213, -70.56643],
-                {"bubblingMouseEvents": true, "color": "#1f2937", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#34c456ff", "fillOpacity": 0.9, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1, "radius": 5, "stroke": true, "weight": 1}
-            ).addTo(marker_cluster_f76d6ab4aa882a5b363bcabfc4b37ba4);
+            var circle_marker_fa8857a0f9adc45ef96a796a5a4ca48c = L.circleMarker(
+                [-46.99671, -70.02744],
+                {"bubblingMouseEvents": true, "color": "#1f2937", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#f09b0dff", "fillOpacity": 0.9, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1, "radius": 5, "stroke": true, "weight": 1}
+            ).addTo(marker_cluster_efcf3298759944cc49f7ee8c689473c7);
         
     
-        var popup_6ac75e87d890563ca110d0b27acb5832 = L.popup({"maxWidth": 350});
+        var popup_d242cd329c9325a4d35ccda9da33858d = L.popup({"maxWidth": 350});
 
         
             
-                var html_b52b61578ef6a27288cd154224bbaa5b = $(`<div id="html_b52b61578ef6a27288cd154224bbaa5b" style="width: 100.0%; height: 100.0%;">     <div style="font-family:Arial; font-size:12px;">       <b>Foco GOES-19</b>       <table style="border-collapse:collapse;margin-top:6px;">         <tr><th style='text-align:left;padding-right:8px'>lat</th><td>-47.30213</td></tr><tr><th style='text-align:left;padding-right:8px'>lon</th><td>-70.56643</td></tr><tr><th style='text-align:left;padding-right:8px'>Power</th><td>8.50037</td></tr><tr><th style='text-align:left;padding-right:8px'>fecha</th><td>2026-12-26</td></tr><tr><th style='text-align:left;padding-right:8px'>hora</th><td>10</td></tr><tr><th style='text-align:left;padding-right:8px'>minutos</th><td>40</td></tr>       </table>     </div>     </div>`)[0];
-                popup_6ac75e87d890563ca110d0b27acb5832.setContent(html_b52b61578ef6a27288cd154224bbaa5b);
+                var html_260782b0c277ea13047039efffa1e0ad = $(`<div id="html_260782b0c277ea13047039efffa1e0ad" style="width: 100.0%; height: 100.0%;">     <div style="font-family:Arial; font-size:12px;">       <b>Foco GOES-19</b>       <table style="border-collapse:collapse;margin-top:6px;">         <tr><th style='text-align:left;padding-right:8px'>lat</th><td>-46.99671</td></tr><tr><th style='text-align:left;padding-right:8px'>lon</th><td>-70.02744</td></tr><tr><th style='text-align:left;padding-right:8px'>Power</th><td>14.73867</td></tr><tr><th style='text-align:left;padding-right:8px'>fecha</th><td>2026-12-26</td></tr><tr><th style='text-align:left;padding-right:8px'>hora</th><td>10</td></tr><tr><th style='text-align:left;padding-right:8px'>minutos</th><td>50</td></tr>       </table>     </div>     </div>`)[0];
+                popup_d242cd329c9325a4d35ccda9da33858d.setContent(html_260782b0c277ea13047039efffa1e0ad);
             
         
 
-        circle_marker_2d9bdd14ed360ba2d41befe12bedba19.bindPopup(popup_6ac75e87d890563ca110d0b27acb5832)
+        circle_marker_fa8857a0f9adc45ef96a796a5a4ca48c.bindPopup(popup_d242cd329c9325a4d35ccda9da33858d)
         ;
 
         
     
     
-            marker_cluster_f76d6ab4aa882a5b363bcabfc4b37ba4.addTo(map_7bce6d642720045bba28ed0232c60a79);
+            var circle_marker_2ec4c4f1c93974d402ace23798ee2bce = L.circleMarker(
+                [-46.99671, -70.00947],
+                {"bubblingMouseEvents": true, "color": "#1f2937", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#f09b0dff", "fillOpacity": 0.9, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1, "radius": 5, "stroke": true, "weight": 1}
+            ).addTo(marker_cluster_efcf3298759944cc49f7ee8c689473c7);
         
     
-            var layer_control_76c4b3a6cad819201dbe9311c2474f4e_layers = {
+        var popup_4ec88c98b31ebbede0d978882e389bef = L.popup({"maxWidth": 350});
+
+        
+            
+                var html_de22e02ba3545d54d3c484411da8a1f0 = $(`<div id="html_de22e02ba3545d54d3c484411da8a1f0" style="width: 100.0%; height: 100.0%;">     <div style="font-family:Arial; font-size:12px;">       <b>Foco GOES-19</b>       <table style="border-collapse:collapse;margin-top:6px;">         <tr><th style='text-align:left;padding-right:8px'>lat</th><td>-46.99671</td></tr><tr><th style='text-align:left;padding-right:8px'>lon</th><td>-70.00947</td></tr><tr><th style='text-align:left;padding-right:8px'>Power</th><td>14.73867</td></tr><tr><th style='text-align:left;padding-right:8px'>fecha</th><td>2026-12-26</td></tr><tr><th style='text-align:left;padding-right:8px'>hora</th><td>10</td></tr><tr><th style='text-align:left;padding-right:8px'>minutos</th><td>50</td></tr>       </table>     </div>     </div>`)[0];
+                popup_4ec88c98b31ebbede0d978882e389bef.setContent(html_de22e02ba3545d54d3c484411da8a1f0);
+            
+        
+
+        circle_marker_2ec4c4f1c93974d402ace23798ee2bce.bindPopup(popup_4ec88c98b31ebbede0d978882e389bef)
+        ;
+
+        
+    
+    
+            marker_cluster_efcf3298759944cc49f7ee8c689473c7.addTo(map_4f4817488e009e4f145ed24b6b62f7c7);
+        
+    
+            var layer_control_22b670f4bed169bff1d035461eacab59_layers = {
                 base_layers : {
-                    "IGN" : tile_layer_8fd8e61547593aae23204b2c2622c5bd,
+                    "IGN" : tile_layer_1305c402924bab8b6da323c125abcda4,
                 },
                 overlays :  {
-                    "macro_element_6a246ee554a44ffa30ca82ea99cb8682" : marker_cluster_6a246ee554a44ffa30ca82ea99cb8682,
-                    "Focos de Calor" : marker_cluster_f76d6ab4aa882a5b363bcabfc4b37ba4,
+                    "macro_element_84ace0ee383364e7bfaf97c3c6baff4e" : marker_cluster_84ace0ee383364e7bfaf97c3c6baff4e,
+                    "Focos de Calor" : marker_cluster_efcf3298759944cc49f7ee8c689473c7,
                 },
             };
-            let layer_control_76c4b3a6cad819201dbe9311c2474f4e = L.control.layers(
-                layer_control_76c4b3a6cad819201dbe9311c2474f4e_layers.base_layers,
-                layer_control_76c4b3a6cad819201dbe9311c2474f4e_layers.overlays,
+            let layer_control_22b670f4bed169bff1d035461eacab59 = L.control.layers(
+                layer_control_22b670f4bed169bff1d035461eacab59_layers.base_layers,
+                layer_control_22b670f4bed169bff1d035461eacab59_layers.overlays,
                 {"autoZIndex": true, "collapsed": true, "position": "topright"}
-            ).addTo(map_7bce6d642720045bba28ed0232c60a79);
+            ).addTo(map_4f4817488e009e4f145ed24b6b62f7c7);
 
         
     
-    var color_map_2ae9710d3069adb68154e9a59afc9643 = {};
+    var color_map_b7dfba556d556ebc782f0c121c78c4b5 = {};
 
     
-    color_map_2ae9710d3069adb68154e9a59afc9643.color = d3.scale.threshold()
-              .domain([8.0, 8.044088176352705, 8.08817635270541, 8.132264529058116, 8.176352705410821, 8.220440881763526, 8.264529058116233, 8.308617234468938, 8.352705410821644, 8.396793587174349, 8.440881763527054, 8.48496993987976, 8.529058116232465, 8.57314629258517, 8.617234468937875, 8.661322645290582, 8.705410821643287, 8.749498997995993, 8.793587174348698, 8.837675350701403, 8.881763527054108, 8.925851703406813, 8.969939879759519, 9.014028056112224, 9.05811623246493, 9.102204408817634, 9.146292585170341, 9.190380761523047, 9.234468937875752, 9.278557114228457, 9.322645290581162, 9.366733466933868, 9.410821643286573, 9.454909819639278, 9.498997995991983, 9.54308617234469, 9.587174348697395, 9.6312625250501, 9.675350701402806, 9.719438877755511, 9.763527054108216, 9.807615230460922, 9.851703406813627, 9.895791583166332, 9.939879759519037, 9.983967935871743, 10.028056112224448, 10.072144288577155, 10.11623246492986, 10.160320641282565, 10.20440881763527, 10.248496993987976, 10.292585170340681, 10.336673346693386, 10.380761523046093, 10.424849699398798, 10.468937875751504, 10.513026052104209, 10.557114228456914, 10.60120240480962, 10.645290581162325, 10.68937875751503, 10.733466933867735, 10.77755511022044, 10.821643286573146, 10.86573146292585, 10.909819639278556, 10.953907815631263, 10.997995991983968, 11.042084168336673, 11.086172344689379, 11.130260521042084, 11.17434869739479, 11.218436873747494, 11.262525050100201, 11.306613226452907, 11.350701402805612, 11.394789579158317, 11.438877755511022, 11.482965931863728, 11.527054108216433, 11.571142284569138, 11.615230460921843, 11.659318637274549, 11.703406813627254, 11.747494989979959, 11.791583166332664, 11.835671342685371, 11.879759519038076, 11.923847695390782, 11.967935871743487, 12.012024048096192, 12.056112224448897, 12.100200400801604, 12.14428857715431, 12.188376753507015, 12.23246492985972, 12.276553106212425, 12.32064128256513, 12.364729458917836, 12.408817635270541, 12.452905811623246, 12.496993987975952, 12.541082164328657, 12.585170340681362, 12.629258517034067, 12.673346693386772, 12.717434869739478, 12.761523046092185, 12.80561122244489, 12.849699398797595, 12.8937875751503, 12.937875751503006, 12.981963927855713, 13.026052104208418, 13.070140280561123, 13.114228456913828, 13.158316633266534, 13.202404809619239, 13.246492985971944, 13.29058116232465, 13.334669338677354, 13.37875751503006, 13.422845691382765, 13.46693386773547, 13.511022044088175, 13.55511022044088, 13.599198396793586, 13.643286573146293, 13.687374749498998, 13.731462925851703, 13.775551102204409, 13.819639278557114, 13.86372745490982, 13.907815631262526, 13.951903807615231, 13.995991983967937, 14.040080160320642, 14.084168336673347, 14.128256513026052, 14.172344689378757, 14.216432865731463, 14.260521042084168, 14.304609218436873, 14.348697394789578, 14.392785571142284, 14.436873747494989, 14.480961923847694, 14.525050100200401, 14.569138276553106, 14.613226452905812, 14.657314629258517, 14.701402805611222, 14.745490981963929, 14.789579158316634, 14.83366733466934, 14.877755511022045, 14.92184368737475, 14.965931863727455, 15.01002004008016, 15.054108216432866, 15.098196392785571, 15.142284569138276, 15.186372745490981, 15.230460921843687, 15.274549098196392, 15.318637274549097, 15.362725450901802, 15.40681362725451, 15.450901803607215, 15.49498997995992, 15.539078156312625, 15.58316633266533, 15.627254509018037, 15.671342685370742, 15.715430861723448, 15.759519038076153, 15.803607214428858, 15.847695390781563, 15.891783567134269, 15.935871743486974, 15.97995991983968, 16.024048096192384, 16.06813627254509, 16.112224448897795, 16.1563126252505, 16.20040080160321, 16.24448897795591, 16.28857715430862, 16.33266533066132, 16.37675350701403, 16.42084168336673, 16.46492985971944, 16.509018036072142, 16.55310621242485, 16.597194388777556, 16.64128256513026, 16.685370741482966, 16.72945891783567, 16.773547094188377, 16.817635270541082, 16.861723446893787, 16.905811623246493, 16.949899799599198, 16.993987975951903, 17.038076152304612, 17.082164328657313, 17.126252505010022, 17.170340681362724, 17.214428857715433, 17.258517034068134, 17.302605210420843, 17.346693386773545, 17.390781563126254, 17.434869739478955, 17.478957915831664, 17.52304609218437, 17.567134268537075, 17.61122244488978, 17.655310621242485, 17.69939879759519, 17.743486973947896, 17.7875751503006, 17.831663326653306, 17.87575150300601, 17.919839679358716, 17.963927855711425, 18.008016032064127, 18.052104208416836, 18.096192384769537, 18.140280561122246, 18.184368737474948, 18.228456913827657, 18.27254509018036, 18.316633266533067, 18.360721442885772, 18.404809619238478, 18.448897795591183, 18.492985971943888, 18.537074148296593, 18.5811623246493, 18.625250501002004, 18.66933867735471, 18.713426853707414, 18.75751503006012, 18.80160320641283, 18.84569138276553, 18.88977955911824, 18.93386773547094, 18.97795591182365, 19.02204408817635, 19.06613226452906, 19.11022044088176, 19.15430861723447, 19.19839679358717, 19.24248496993988, 19.286573146292586, 19.33066132264529, 19.374749498997996, 19.4188376753507, 19.462925851703407, 19.507014028056112, 19.551102204408817, 19.595190380761522, 19.639278557114228, 19.683366733466933, 19.72745490981964, 19.771543086172343, 19.815631262525052, 19.859719438877754, 19.903807615230463, 19.947895791583164, 19.991983967935873, 20.036072144288575, 20.080160320641284, 20.12424849699399, 20.168336673346694, 20.2124248496994, 20.256513026052104, 20.30060120240481, 20.344689378757515, 20.38877755511022, 20.432865731462925, 20.47695390781563, 20.521042084168336, 20.565130260521045, 20.609218436873746, 20.653306613226455, 20.697394789579157, 20.741482965931866, 20.785571142284567, 20.829659318637276, 20.873747494989978, 20.917835671342687, 20.961923847695388, 21.006012024048097, 21.050100200400802, 21.094188376753507, 21.138276553106213, 21.182364729458918, 21.226452905811623, 21.27054108216433, 21.314629258517034, 21.35871743486974, 21.402805611222444, 21.44689378757515, 21.490981963927858, 21.53507014028056, 21.57915831663327, 21.62324649298597, 21.66733466933868, 21.71142284569138, 21.75551102204409, 21.79959919839679, 21.8436873747495, 21.887775551102205, 21.93186372745491, 21.975951903807616, 22.02004008016032, 22.064128256513026, 22.10821643286573, 22.152304609218437, 22.196392785571142, 22.240480961923847, 22.284569138276552, 22.32865731462926, 22.372745490981963, 22.41683366733467, 22.460921843687373, 22.505010020040082, 22.549098196392784, 22.593186372745492, 22.637274549098194, 22.681362725450903, 22.725450901803605, 22.769539078156313, 22.81362725450902, 22.857715430861724, 22.90180360721443, 22.945891783567134, 22.98997995991984, 23.034068136272545, 23.07815631262525, 23.122244488977955, 23.16633266533066, 23.210420841683366, 23.254509018036075, 23.298597194388776, 23.342685370741485, 23.386773547094187, 23.430861723446895, 23.474949899799597, 23.519038076152306, 23.563126252505008, 23.607214428857716, 23.65130260521042, 23.695390781563127, 23.739478957915832, 23.783567134268537, 23.827655310621243, 23.871743486973948, 23.915831663326653, 23.95991983967936, 24.004008016032063, 24.04809619238477, 24.092184368737474, 24.13627254509018, 24.180360721442884, 24.22444889779559, 24.268537074148295, 24.312625250501004, 24.35671342685371, 24.400801603206414, 24.44488977955912, 24.488977955911825, 24.53306613226453, 24.577154308617235, 24.62124248496994, 24.665330661322646, 24.70941883767535, 24.753507014028056, 24.79759519038076, 24.841683366733466, 24.88577154308617, 24.929859719438877, 24.973947895791582, 25.018036072144287, 25.062124248496993, 25.106212424849698, 25.150300601202403, 25.194388777555112, 25.238476953907817, 25.282565130260522, 25.326653306613228, 25.370741482965933, 25.414829659318638, 25.458917835671343, 25.50300601202405, 25.547094188376754, 25.59118236472946, 25.635270541082164, 25.67935871743487, 25.723446893787575, 25.76753507014028, 25.811623246492985, 25.85571142284569, 25.899799599198396, 25.9438877755511, 25.987975951903806, 26.03206412825651, 26.07615230460922, 26.120240480961925, 26.16432865731463, 26.208416833667336, 26.25250501002004, 26.296593186372746, 26.34068136272545, 26.384769539078157, 26.428857715430862, 26.472945891783567, 26.517034068136272, 26.561122244488978, 26.605210420841683, 26.649298597194388, 26.693386773547093, 26.7374749498998, 26.781563126252504, 26.82565130260521, 26.869739478957914, 26.91382765531062, 26.95791583166333, 27.002004008016034, 27.04609218436874, 27.090180360721444, 27.13426853707415, 27.178356713426854, 27.22244488977956, 27.266533066132265, 27.31062124248497, 27.354709418837675, 27.39879759519038, 27.442885771543086, 27.48697394789579, 27.531062124248496, 27.5751503006012, 27.619238476953907, 27.663326653306612, 27.707414829659317, 27.751503006012022, 27.795591182364728, 27.839679358717436, 27.88376753507014, 27.927855711422847, 27.971943887775552, 28.016032064128257, 28.060120240480963, 28.104208416833668, 28.148296593186373, 28.19238476953908, 28.236472945891784, 28.28056112224449, 28.324649298597194, 28.3687374749499, 28.412825651302605, 28.45691382765531, 28.501002004008015, 28.54509018036072, 28.589178356713425, 28.63326653306613, 28.677354709418836, 28.721442885771545, 28.76553106212425, 28.809619238476955, 28.85370741482966, 28.897795591182366, 28.94188376753507, 28.985971943887776, 29.03006012024048, 29.074148296593187, 29.118236472945892, 29.162324649298597, 29.206412825651302, 29.250501002004007, 29.294589178356713, 29.338677354709418, 29.382765531062123, 29.42685370741483, 29.470941883767534, 29.51503006012024, 29.559118236472944, 29.603206412825653, 29.647294589178358, 29.691382765531063, 29.73547094188377, 29.779559118236474, 29.82364729458918, 29.867735470941884, 29.91182364729459, 29.955911823647295, 30.0])
+    color_map_b7dfba556d556ebc782f0c121c78c4b5.color = d3.scale.threshold()
+              .domain([3.0, 3.06813627254509, 3.1362725450901805, 3.2044088176352705, 3.2725450901803605, 3.340681362725451, 3.408817635270541, 3.476953907815631, 3.5450901803607215, 3.6132264529058116, 3.681362725450902, 3.749498997995992, 3.817635270541082, 3.8857715430861726, 3.9539078156312626, 4.022044088176353, 4.090180360721443, 4.158316633266534, 4.226452905811623, 4.294589178356714, 4.362725450901804, 4.430861723446894, 4.498997995991984, 4.567134268537075, 4.635270541082164, 4.703406813627255, 4.771543086172345, 4.839679358717435, 4.907815631262525, 4.975951903807616, 5.044088176352705, 5.112224448897796, 5.180360721442886, 5.248496993987976, 5.316633266533066, 5.384769539078157, 5.452905811623246, 5.521042084168337, 5.589178356713427, 5.657314629258517, 5.725450901803607, 5.793587174348698, 5.861723446893787, 5.929859719438878, 5.997995991983968, 6.066132264529058, 6.134268537074148, 6.202404809619239, 6.270541082164328, 6.338677354709419, 6.406813627254509, 6.474949899799599, 6.543086172344689, 6.61122244488978, 6.679358717434869, 6.74749498997996, 6.81563126252505, 6.88376753507014, 6.95190380761523, 7.020040080160321, 7.0881763527054105, 7.156312625250501, 7.224448897795591, 7.292585170340681, 7.3607214428857715, 7.428857715430862, 7.4969939879759515, 7.565130260521042, 7.6332665330661325, 7.701402805611222, 7.7695390781563125, 7.837675350701403, 7.905811623246493, 7.973947895791583, 8.042084168336673, 8.110220440881765, 8.178356713426854, 8.246492985971944, 8.314629258517034, 8.382765531062123, 8.450901803607215, 8.519038076152306, 8.587174348697395, 8.655310621242485, 8.723446893787575, 8.791583166332664, 8.859719438877756, 8.927855711422847, 8.995991983967937, 9.064128256513026, 9.132264529058116, 9.200400801603205, 9.268537074148297, 9.336673346693388, 9.404809619238478, 9.472945891783567, 9.541082164328657, 9.609218436873746, 9.677354709418838, 9.745490981963929, 9.813627254509019, 9.881763527054108, 9.949899799599198, 10.018036072144287, 10.086172344689379, 10.15430861723447, 10.22244488977956, 10.29058116232465, 10.358717434869739, 10.426853707414828, 10.49498997995992, 10.563126252505011, 10.6312625250501, 10.69939879759519, 10.76753507014028, 10.83567134268537, 10.90380761523046, 10.971943887775552, 11.040080160320642, 11.108216432865731, 11.176352705410821, 11.244488977955912, 11.312625250501002, 11.380761523046091, 11.448897795591183, 11.517034068136272, 11.585170340681362, 11.653306613226453, 11.721442885771543, 11.789579158316633, 11.857715430861724, 11.925851703406813, 11.993987975951903, 12.062124248496994, 12.130260521042084, 12.198396793587174, 12.266533066132265, 12.334669338677354, 12.402805611222444, 12.470941883767535, 12.539078156312625, 12.607214428857715, 12.675350701402806, 12.743486973947896, 12.811623246492985, 12.879759519038076, 12.947895791583166, 13.016032064128256, 13.084168336673347, 13.152304609218437, 13.220440881763528, 13.288577154308618, 13.356713426853707, 13.424849699398798, 13.492985971943888, 13.561122244488978, 13.629258517034069, 13.697394789579159, 13.765531062124248, 13.83366733466934, 13.901803607214429, 13.969939879759519, 14.03807615230461, 14.1062124248497, 14.17434869739479, 14.24248496993988, 14.31062124248497, 14.37875751503006, 14.446893787575151, 14.51503006012024, 14.58316633266533, 14.651302605210422, 14.719438877755511, 14.7875751503006, 14.855711422845692, 14.923847695390782, 14.991983967935871, 15.060120240480963, 15.128256513026052, 15.196392785571142, 15.264529058116233, 15.332665330661323, 15.400801603206412, 15.468937875751504, 15.537074148296593, 15.605210420841683, 15.673346693386774, 15.741482965931864, 15.809619238476953, 15.877755511022045, 15.945891783567134, 16.014028056112224, 16.082164328657313, 16.150300601202403, 16.218436873747493, 16.286573146292586, 16.354709418837675, 16.422845691382765, 16.490981963927858, 16.559118236472948, 16.627254509018037, 16.695390781563127, 16.763527054108216, 16.831663326653306, 16.899799599198396, 16.967935871743485, 17.036072144288575, 17.104208416833668, 17.172344689378757, 17.240480961923847, 17.30861723446894, 17.37675350701403, 17.44488977955912, 17.51302605210421, 17.5811623246493, 17.649298597194388, 17.717434869739478, 17.785571142284567, 17.853707414829657, 17.92184368737475, 17.98997995991984, 18.05811623246493, 18.126252505010022, 18.194388777555112, 18.2625250501002, 18.33066132264529, 18.39879759519038, 18.46693386773547, 18.53507014028056, 18.60320641282565, 18.67134268537074, 18.739478957915832, 18.80761523046092, 18.87575150300601, 18.943887775551104, 19.012024048096194, 19.080160320641284, 19.148296593186373, 19.216432865731463, 19.284569138276552, 19.352705410821642, 19.420841683366735, 19.488977955911825, 19.557114228456914, 19.625250501002004, 19.693386773547093, 19.761523046092183, 19.829659318637276, 19.897795591182366, 19.965931863727455, 20.034068136272545, 20.102204408817634, 20.170340681362724, 20.238476953907817, 20.306613226452907, 20.374749498997996, 20.442885771543086, 20.511022044088175, 20.579158316633265, 20.647294589178358, 20.715430861723448, 20.783567134268537, 20.851703406813627, 20.919839679358716, 20.987975951903806, 21.0561122244489, 21.12424849699399, 21.19238476953908, 21.260521042084168, 21.328657314629258, 21.396793587174347, 21.46492985971944, 21.53306613226453, 21.60120240480962, 21.66933867735471, 21.7374749498998, 21.805611222444888, 21.87374749498998, 21.94188376753507, 22.01002004008016, 22.07815631262525, 22.14629258517034, 22.21442885771543, 22.282565130260522, 22.350701402805612, 22.4188376753507, 22.48697394789579, 22.55511022044088, 22.62324649298597, 22.691382765531063, 22.759519038076153, 22.827655310621243, 22.895791583166332, 22.96392785571142, 23.03206412825651, 23.100200400801604, 23.168336673346694, 23.236472945891784, 23.304609218436873, 23.372745490981963, 23.440881763527056, 23.509018036072145, 23.577154308617235, 23.645290581162325, 23.713426853707414, 23.781563126252504, 23.849699398797597, 23.917835671342687, 23.985971943887776, 24.054108216432866, 24.122244488977955, 24.190380761523045, 24.258517034068138, 24.326653306613228, 24.394789579158317, 24.462925851703407, 24.531062124248496, 24.599198396793586, 24.66733466933868, 24.73547094188377, 24.803607214428858, 24.871743486973948, 24.939879759519037, 25.008016032064127, 25.07615230460922, 25.14428857715431, 25.2124248496994, 25.28056112224449, 25.34869739478958, 25.416833667334668, 25.48496993987976, 25.55310621242485, 25.62124248496994, 25.68937875751503, 25.75751503006012, 25.82565130260521, 25.893787575150302, 25.96192384769539, 26.03006012024048, 26.09819639278557, 26.16633266533066, 26.23446893787575, 26.302605210420843, 26.370741482965933, 26.438877755511022, 26.507014028056112, 26.5751503006012, 26.64328657314629, 26.711422845691384, 26.779559118236474, 26.847695390781563, 26.915831663326653, 26.983967935871743, 27.052104208416832, 27.120240480961925, 27.188376753507015, 27.256513026052104, 27.324649298597194, 27.392785571142284, 27.460921843687373, 27.529058116232466, 27.597194388777556, 27.665330661322646, 27.733466933867735, 27.801603206412825, 27.869739478957914, 27.937875751503007, 28.006012024048097, 28.074148296593187, 28.142284569138276, 28.210420841683366, 28.278557114228455, 28.34669338677355, 28.414829659318638, 28.482965931863728, 28.551102204408817, 28.619238476953907, 28.687374749498996, 28.75551102204409, 28.82364729458918, 28.89178356713427, 28.95991983967936, 29.028056112224448, 29.096192384769537, 29.16432865731463, 29.23246492985972, 29.30060120240481, 29.3687374749499, 29.43687374749499, 29.50501002004008, 29.57314629258517, 29.64128256513026, 29.70941883767535, 29.77755511022044, 29.84569138276553, 29.91382765531062, 29.981963927855713, 30.050100200400802, 30.118236472945892, 30.18637274549098, 30.25450901803607, 30.322645290581164, 30.390781563126254, 30.458917835671343, 30.527054108216433, 30.595190380761522, 30.663326653306612, 30.731462925851705, 30.799599198396795, 30.867735470941884, 30.935871743486974, 31.004008016032063, 31.072144288577153, 31.140280561122246, 31.208416833667336, 31.276553106212425, 31.344689378757515, 31.412825651302605, 31.480961923847694, 31.549098196392787, 31.617234468937877, 31.685370741482966, 31.753507014028056, 31.821643286573146, 31.889779559118235, 31.95791583166333, 32.02605210420842, 32.09418837675351, 32.1623246492986, 32.23046092184369, 32.298597194388776, 32.366733466933866, 32.434869739478955, 32.503006012024045, 32.571142284569135, 32.639278557114224, 32.707414829659314, 32.77555110220441, 32.8436873747495, 32.91182364729459, 32.97995991983968, 33.04809619238477, 33.11623246492986, 33.184368737474955, 33.252505010020045, 33.320641282565134, 33.388777555110224, 33.45691382765531, 33.5250501002004, 33.59318637274549, 33.66132264529058, 33.72945891783567, 33.79759519038076, 33.86573146292585, 33.93386773547094, 34.00200400801603, 34.07014028056112, 34.13827655310621, 34.2064128256513, 34.27454909819639, 34.34268537074148, 34.410821643286575, 34.478957915831664, 34.547094188376754, 34.61523046092184, 34.68336673346693, 34.75150300601202, 34.81963927855712, 34.88777555110221, 34.9559118236473, 35.02404809619239, 35.09218436873748, 35.16032064128257, 35.22845691382766, 35.296593186372746, 35.364729458917836, 35.432865731462925, 35.501002004008015, 35.569138276553105, 35.637274549098194, 35.705410821643284, 35.77354709418837, 35.84168336673347, 35.90981963927856, 35.97795591182365, 36.04609218436874, 36.11422845691383, 36.18236472945892, 36.25050100200401, 36.3186372745491, 36.38677354709419, 36.454909819639276, 36.523046092184366, 36.591182364729455, 36.65931863727455, 36.72745490981964, 36.79559118236473, 36.86372745490982, 36.93186372745491, 37.0])
               .range(['#22c55eff', '#23c55dff', '#25c55cff', '#26c55cff', '#28c55bff', '#2ac55aff', '#2bc45aff', '#2dc459ff', '#2fc458ff', '#30c458ff', '#32c457ff', '#33c456ff', '#35c456ff', '#37c355ff', '#38c354ff', '#3ac353ff', '#3bc353ff', '#3dc352ff', '#3fc351ff', '#40c351ff', '#42c250ff', '#43c24fff', '#45c24fff', '#47c24eff', '#48c24dff', '#4ac24dff', '#4bc24cff', '#4dc14bff', '#4fc14aff', '#50c14aff', '#52c149ff', '#54c148ff', '#55c148ff', '#57c047ff', '#58c046ff', '#5ac046ff', '#5cc045ff', '#5dc044ff', '#5fc044ff', '#60c043ff', '#62bf42ff', '#64bf41ff', '#65bf41ff', '#67bf40ff', '#68bf3fff', '#6abf3fff', '#6cbf3eff', '#6dbe3dff', '#6fbe3dff', '#70be3cff', '#72be3bff', '#74be3bff', '#75be3aff', '#77be39ff', '#79bd38ff', '#7abd38ff', '#7cbd37ff', '#7dbd36ff', '#7fbd36ff', '#81bd35ff', '#82bd34ff', '#84bc34ff', '#85bc33ff', '#87bc32ff', '#89bc32ff', '#8abc31ff', '#8cbc30ff', '#8dbc2fff', '#8fbb2fff', '#91bb2eff', '#92bb2dff', '#94bb2dff', '#96bb2cff', '#97bb2bff', '#99bb2bff', '#9aba2aff', '#9cba29ff', '#9eba29ff', '#9fba28ff', '#a1ba27ff', '#a2ba27ff', '#a4ba26ff', '#a6b925ff', '#a7b924ff', '#a9b924ff', '#aab923ff', '#acb922ff', '#aeb922ff', '#afb921ff', '#b1b820ff', '#b2b820ff', '#b4b81fff', '#b6b81eff', '#b7b81eff', '#b9b81dff', '#bbb81cff', '#bcb71bff', '#beb71bff', '#bfb71aff', '#c1b719ff', '#c3b719ff', '#c4b718ff', '#c6b617ff', '#c7b617ff', '#c9b616ff', '#cbb615ff', '#ccb615ff', '#ceb614ff', '#cfb613ff', '#d1b512ff', '#d3b512ff', '#d4b511ff', '#d6b510ff', '#d8b510ff', '#d9b50fff', '#dbb50eff', '#dcb40eff', '#deb40dff', '#e0b40cff', '#e1b40cff', '#e3b40bff', '#e4b40aff', '#e6b409ff', '#e8b309ff', '#e9b308ff', '#eab308ff', '#ebb308ff', '#ebb208ff', '#ebb208ff', '#ebb108ff', '#ebb008ff', '#ebb008ff', '#ebaf08ff', '#ebaf08ff', '#ecae09ff', '#ecae09ff', '#ecad09ff', '#ecad09ff', '#ecac09ff', '#ecac09ff', '#ecab09ff', '#ecab09ff', '#ecaa09ff', '#edaa0aff', '#eda90aff', '#eda90aff', '#eda80aff', '#eda80aff', '#eda70aff', '#eda70aff', '#eda60aff', '#eea60aff', '#eea50bff', '#eea50bff', '#eea40bff', '#eea40bff', '#eea30bff', '#eea30bff', '#eea20bff', '#efa20bff', '#efa10cff', '#efa10cff', '#efa00cff', '#efa00cff', '#ef9f0cff', '#ef9e0cff', '#ef9e0cff', '#f09d0cff', '#f09d0cff', '#f09c0dff', '#f09c0dff', '#f09b0dff', '#f09b0dff', '#f09a0dff', '#f09a0dff', '#f0990dff', '#f1990dff', '#f1980dff', '#f1980eff', '#f1970eff', '#f1970eff', '#f1960eff', '#f1960eff', '#f1950eff', '#f2950eff', '#f2940eff', '#f2940eff', '#f2930fff', '#f2930fff', '#f2920fff', '#f2920fff', '#f2910fff', '#f3910fff', '#f3900fff', '#f3900fff', '#f38f0fff', '#f38f10ff', '#f38e10ff', '#f38d10ff', '#f38d10ff', '#f48c10ff', '#f48c10ff', '#f48b10ff', '#f48b10ff', '#f48a10ff', '#f48a11ff', '#f48911ff', '#f48911ff', '#f48811ff', '#f58811ff', '#f58711ff', '#f58711ff', '#f58611ff', '#f58611ff', '#f58512ff', '#f58512ff', '#f58412ff', '#f68412ff', '#f68312ff', '#f68312ff', '#f68212ff', '#f68212ff', '#f68112ff', '#f68113ff', '#f68013ff', '#f78013ff', '#f77f13ff', '#f77f13ff', '#f77e13ff', '#f77e13ff', '#f77d13ff', '#f77c14ff', '#f77c14ff', '#f77b14ff', '#f87b14ff', '#f87a14ff', '#f87a14ff', '#f87914ff', '#f87914ff', '#f87814ff', '#f87815ff', '#f87715ff', '#f97715ff', '#f97615ff', '#f97615ff', '#f97515ff', '#f97515ff', '#f97415ff', '#f97415ff', '#f97316ff', '#f97316ff', '#f97216ff', '#f97217ff', '#f97217ff', '#f97117ff', '#f97118ff', '#f97018ff', '#f97018ff', '#f97019ff', '#f96f19ff', '#f96f19ff', '#f96f1aff', '#f86e1aff', '#f86e1bff', '#f86d1bff', '#f86d1bff', '#f86d1cff', '#f86c1cff', '#f86c1cff', '#f86c1dff', '#f86b1dff', '#f86b1eff', '#f86a1eff', '#f86a1eff', '#f86a1fff', '#f7691fff', '#f7691fff', '#f76920ff', '#f76820ff', '#f76821ff', '#f76721ff', '#f76721ff', '#f76722ff', '#f76622ff', '#f76622ff', '#f76623ff', '#f76523ff', '#f66523ff', '#f66424ff', '#f66424ff', '#f66425ff', '#f66325ff', '#f66325ff', '#f66226ff', '#f66226ff', '#f66226ff', '#f66127ff', '#f66127ff', '#f66128ff', '#f56028ff', '#f56028ff', '#f55f29ff', '#f55f29ff', '#f55f29ff', '#f55e2aff', '#f55e2aff', '#f55e2bff', '#f55d2bff', '#f55d2bff', '#f55c2cff', '#f55c2cff', '#f55c2cff', '#f45b2dff', '#f45b2dff', '#f45b2dff', '#f45a2eff', '#f45a2eff', '#f4592fff', '#f4592fff', '#f4592fff', '#f45830ff', '#f45830ff', '#f45830ff', '#f45731ff', '#f35731ff', '#f35632ff', '#f35632ff', '#f35632ff', '#f35533ff', '#f35533ff', '#f35533ff', '#f35434ff', '#f35434ff', '#f35334ff', '#f35335ff', '#f35335ff', '#f35236ff', '#f25236ff', '#f25136ff', '#f25137ff', '#f25137ff', '#f25037ff', '#f25038ff', '#f25038ff', '#f24f39ff', '#f24f39ff', '#f24e39ff', '#f24e3aff', '#f24e3aff', '#f14d3aff', '#f14d3bff', '#f14d3bff', '#f14c3cff', '#f14c3cff', '#f14b3cff', '#f14b3dff', '#f14b3dff', '#f14a3dff', '#f14a3eff', '#f14a3eff', '#f1493eff', '#f1493fff', '#f0483fff', '#f04840ff', '#f04840ff', '#f04740ff', '#f04741ff', '#f04741ff', '#f04641ff', '#f04642ff', '#f04542ff', '#f04543ff', '#f04543ff', '#f04443ff', '#ef4444ff', '#ef4445ff', '#ee4346ff', '#ed4347ff', '#ec4348ff', '#eb4249ff', '#ea424aff', '#e9424bff', '#e8424cff', '#e7414dff', '#e7414fff', '#e64150ff', '#e54151ff', '#e44052ff', '#e34053ff', '#e24054ff', '#e13f55ff', '#e03f56ff', '#df3f57ff', '#de3f59ff', '#dd3e5aff', '#dd3e5bff', '#dc3e5cff', '#db3e5dff', '#da3d5eff', '#d93d5fff', '#d83d60ff', '#d73c61ff', '#d63c63ff', '#d53c64ff', '#d43c65ff', '#d33b66ff', '#d33b67ff', '#d23b68ff', '#d13b69ff', '#d03a6aff', '#cf3a6bff', '#ce3a6dff', '#cd396eff', '#cc396fff', '#cb3970ff', '#ca3971ff', '#c93872ff', '#c93873ff', '#c83874ff', '#c73875ff', '#c63777ff', '#c53778ff', '#c43779ff', '#c3367aff', '#c2367bff', '#c1367cff', '#c0367dff', '#bf357eff', '#bf357fff', '#be3581ff', '#bd3582ff', '#bc3483ff', '#bb3484ff', '#ba3485ff', '#b93386ff', '#b83387ff', '#b73388ff', '#b63389ff', '#b5328bff', '#b5328cff', '#b4328dff', '#b3328eff', '#b2318fff', '#b13190ff', '#b03191ff', '#af3092ff', '#ae3093ff', '#ad3095ff', '#ac3096ff', '#ab2f97ff', '#ab2f98ff', '#aa2f99ff', '#a92e9aff', '#a82e9bff', '#a72e9cff', '#a62e9dff', '#a52d9fff', '#a42da0ff', '#a32da1ff', '#a22da2ff', '#a12ca3ff', '#a12ca4ff', '#a02ca5ff', '#9f2ba6ff', '#9e2ba7ff', '#9d2ba9ff', '#9c2baaff', '#9b2aabff', '#9a2aacff', '#992aadff', '#982aaeff', '#9729afff', '#9729b0ff', '#9629b1ff', '#9528b3ff', '#9428b4ff', '#9328b5ff', '#9228b6ff', '#9127b7ff', '#9027b8ff', '#8f27b9ff', '#8e27baff', '#8d26bbff', '#8d26bdff', '#8c26beff', '#8b25bfff', '#8a25c0ff', '#8925c1ff', '#8825c2ff', '#8724c3ff', '#8624c4ff', '#8524c5ff', '#8424c7ff', '#8323c8ff', '#8323c9ff', '#8223caff', '#8122cbff', '#8022ccff', '#7f22cdff', '#7e22ceff']);
     
 
-    color_map_2ae9710d3069adb68154e9a59afc9643.x = d3.scale.linear()
-              .domain([8.0, 30.0])
+    color_map_b7dfba556d556ebc782f0c121c78c4b5.x = d3.scale.linear()
+              .domain([3.0, 37.0])
               .range([0, 450 - 50]);
 
-    color_map_2ae9710d3069adb68154e9a59afc9643.legend = L.control({position: 'topright'});
-    color_map_2ae9710d3069adb68154e9a59afc9643.legend.onAdd = function (map) {var div = L.DomUtil.create('div', 'legend'); return div};
-    color_map_2ae9710d3069adb68154e9a59afc9643.legend.addTo(figure_7885a1e0837b7c1475de6a52c6a88143);
+    color_map_b7dfba556d556ebc782f0c121c78c4b5.legend = L.control({position: 'topright'});
+    color_map_b7dfba556d556ebc782f0c121c78c4b5.legend.onAdd = function (map) {var div = L.DomUtil.create('div', 'legend'); return div};
+    color_map_b7dfba556d556ebc782f0c121c78c4b5.legend.addTo(figure_b10036f63995ed533211dbec397ccc00);
 
-    color_map_2ae9710d3069adb68154e9a59afc9643.xAxis = d3.svg.axis()
-        .scale(color_map_2ae9710d3069adb68154e9a59afc9643.x)
+    color_map_b7dfba556d556ebc782f0c121c78c4b5.xAxis = d3.svg.axis()
+        .scale(color_map_b7dfba556d556ebc782f0c121c78c4b5.x)
         .orient("top")
         .tickSize(1)
-        .tickValues([8.0, 13.5, 19.0, 24.5, 30.0]);
+        .tickValues([3.0, 11.5, 20.0, 28.5, 37.0]);
 
-    color_map_2ae9710d3069adb68154e9a59afc9643.svg = d3.select(".legend.leaflet-control").append("svg")
+    color_map_b7dfba556d556ebc782f0c121c78c4b5.svg = d3.select(".legend.leaflet-control").append("svg")
         .attr("id", 'legend')
         .attr("width", 450)
         .attr("height", 40);
 
-    color_map_2ae9710d3069adb68154e9a59afc9643.g = color_map_2ae9710d3069adb68154e9a59afc9643.svg.append("g")
+    color_map_b7dfba556d556ebc782f0c121c78c4b5.g = color_map_b7dfba556d556ebc782f0c121c78c4b5.svg.append("g")
         .attr("class", "key")
         .attr("fill", "black")
         .attr("transform", "translate(25,16)");
 
-    color_map_2ae9710d3069adb68154e9a59afc9643.g.selectAll("rect")
-        .data(color_map_2ae9710d3069adb68154e9a59afc9643.color.range().map(function(d, i) {
+    color_map_b7dfba556d556ebc782f0c121c78c4b5.g.selectAll("rect")
+        .data(color_map_b7dfba556d556ebc782f0c121c78c4b5.color.range().map(function(d, i) {
           return {
-            x0: i ? color_map_2ae9710d3069adb68154e9a59afc9643.x(color_map_2ae9710d3069adb68154e9a59afc9643.color.domain()[i - 1]) : color_map_2ae9710d3069adb68154e9a59afc9643.x.range()[0],
-            x1: i < color_map_2ae9710d3069adb68154e9a59afc9643.color.domain().length ? color_map_2ae9710d3069adb68154e9a59afc9643.x(color_map_2ae9710d3069adb68154e9a59afc9643.color.domain()[i]) : color_map_2ae9710d3069adb68154e9a59afc9643.x.range()[1],
+            x0: i ? color_map_b7dfba556d556ebc782f0c121c78c4b5.x(color_map_b7dfba556d556ebc782f0c121c78c4b5.color.domain()[i - 1]) : color_map_b7dfba556d556ebc782f0c121c78c4b5.x.range()[0],
+            x1: i < color_map_b7dfba556d556ebc782f0c121c78c4b5.color.domain().length ? color_map_b7dfba556d556ebc782f0c121c78c4b5.x(color_map_b7dfba556d556ebc782f0c121c78c4b5.color.domain()[i]) : color_map_b7dfba556d556ebc782f0c121c78c4b5.x.range()[1],
             z: d
           };
         }))
@@ -318,7 +423,7 @@
         .attr("width", function(d) { return d.x1 - d.x0; })
         .style("fill", function(d) { return d.z; });
 
-    color_map_2ae9710d3069adb68154e9a59afc9643.g.call(color_map_2ae9710d3069adb68154e9a59afc9643.xAxis).append("text")
+    color_map_b7dfba556d556ebc782f0c121c78c4b5.g.call(color_map_b7dfba556d556ebc782f0c121c78c4b5.xAxis).append("text")
         .attr("class", "caption")
         .attr("y", 21)
         .attr("fill", "black")
